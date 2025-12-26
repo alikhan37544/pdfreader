@@ -1,0 +1,7 @@
+streamlit
+img2table
+paddlepaddle
+paddleocr
+opencv-python-headless
+openpyxl
+pdf2image
